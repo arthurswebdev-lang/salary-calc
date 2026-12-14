@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:44:43.795Z",
+  "lastUpdated": "2026-12-14T11:56:16.266Z",
   "source": "https://ameriabank.am/en/exchange-rates",
   "rateType": "non-cash",
   "rates": {
@@ -8,12 +8,12 @@
       "sell": 361.5
     },
     "EUR": {
-      "buy": 382,
-      "sell": 396
+      "buy": 380,
+      "sell": 394
     },
     "GBP": {
-      "buy": 455,
-      "sell": 475
+      "buy": 454,
+      "sell": 474
     },
     "RUB": {
       "buy": 4.23,
